@@ -18,3 +18,5 @@ For new faculty applications, prefer a `variant.json` overlay based on `faculty`
 - [Drew University — Spring 2027 Adjunct Mathematics & Computer Science / CSCI150](drew-university-adjunct-math-cs-spring-2027/README.md): three-page Python-focused CV and one-page letter prepared; PDFs require ZIP sync; application unsubmitted.
 
 - [Excelsior University — Part-Time Online Faculty, Computer Science](excelsior-university-online-computer-science-adjunct-2026/README.md): CV and one-page letter verified; three private references pending; status preparing.
+
+- [Murray State College (Oklahoma) — Online Science Adjunct](murray-state-college-science-adjunct-online-2026/README.md): documents verified; transcript/graduate-credit eligibility check pending; status ready, not submitted.

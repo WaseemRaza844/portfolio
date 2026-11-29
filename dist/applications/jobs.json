@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-25",
+  "asOf": "2026-11-29",
   "description": "Public, non-sensitive faculty job application tracker; submission statuses only when user-confirmed.",
   "statuses": [
     "saved",
@@ -1621,6 +1621,32 @@
       "postingDescription": "Excelsior University has a new job opportunity as a part-time online computer science faculty. Fill out your application here!",
       "enrichmentSource": "https://www.excelsior.edu/job/part-time-online-faculty-computer-science/",
       "enrichedAt": "2026-11-25"
+    },
+    {
+      "id": "murray-state-college-science-adjunct-online-2026",
+      "institution": "Murray State College (Oklahoma)",
+      "title": "Science Adjunct — Online",
+      "location": "Remote, Oklahoma",
+      "type": "Online adjunct; semester renewal",
+      "area": "Science, Physical Science, Physics, Scientific Computing",
+      "status": "ready",
+      "priority": "medium",
+      "postingUrl": "https://www.higheredjobs.com/adjunct/details.cfm?JobCode=179588049",
+      "officialUrl": "https://www.schooljobs.com/careers/mscok",
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "Murray State College online science faculty CV (3-page PDF)",
+        "Murray State College Science Adjunct cover letter (1-page PDF)",
+        "Online science teaching philosophy (2-page PDF; optional)"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/murray-state-college-science-adjunct-online-2026/",
+      "submittedAt": null,
+      "lastReviewed": "2026-11-29",
+      "nextAction": "Check with MSC whether ECE/Telecommunications graduate transcripts satisfy the 18 graduate science hours/physics-subfield requirement; confirm remote/distance-site expectations and submit through MSC careers if eligible; report submission.",
+      "notes": "Three PDF documents and editable LaTeX compiled and visually verified locally; downloadable sync ZIP provided. GitHub folder initially contains only README, not PDF binaries, until applicant runs local sync script. No prior instructor-of-record physics or online science experience claimed. No submission confirmed. Salary $600 per credit."
     }
   ]
 }
