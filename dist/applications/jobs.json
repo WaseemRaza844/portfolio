@@ -1776,7 +1776,16 @@
       "submittedAt": null,
       "lastReviewed": "2026-11-29",
       "nextAction": "Confirm daytime/afternoon availability at Bethlehem campus, ensure ECE graduate degree accepted as related mathematics discipline, then submit through official Workday posting and confirm submission.",
-      "notes": "User-confirmed mathematics tutoring distinct from lecturer-of-record courses. PDFs/TeX generated, checked, and in downloadable ZIP; binaries not yet committed to GitHub. No ALEKS teaching claimed. No submission confirmed."
+      "notes": "User-confirmed mathematics tutoring distinct from lecturer-of-record courses. PDFs/TeX generated, checked, and in downloadable ZIP; binaries not yet committed to GitHub. No ALEKS teaching claimed. No submission confirmed.",
+      "enrichmentStatus": "complete",
+      "enrichmentMessage": "Structured JobPosting data extracted from the public posting page. Review the details and verify required documents before applying.",
+      "datePosted": "2025-09-11",
+      "postingDescription": "The staff and faculty of Northampton Community College share a single goal: to help students transform their lives through education. It's a goal that reaps rewards thousands of times over the course of a career. Employees at Northampton receive competitive compensation and an array of benefits while working on campuses located in a region with a very high quality of life. We invite you to consider to applying for one of our currently available positions. For more information on the College, please visit www.northampton.edu. For more information on life in the Lehigh Valley, please visit https://www.northampton.edu/about/working-at-ncc/life-in-the-area.html. NCC is strongly committed to increasing the diversity of the college community and the curriculum. Candidates who can contribute to that goal are encouraged to identify their strengths or experiences in this area. *** Adjunct, Mathematics ~~~~~~~~~~~~~~~~~~~~~ Please note that this position will remain open until filled. ~~~~~~~~~~~~~~~~~~~~~ Summary: Credit part-time, adjunct faculty teaching positions in Developmental Mathematics. Specific opportunities available to teach in our Developmental Math sequence: Pre-Algebra, Elementary Algebra, and Intermediate Algebra. We have a particular need to staff daytime and afternoon classes at our Bethlehem, PA campus. The ideal candidate will provide high-quality instruction to students who need to strengthen their foundational math skills in order to succeed in college-level math courses. Qualifications: Master’s degree in discipline or related field from a regionally accredited Institution required. Preferred: College teaching experience working with students who come from various academic, socioeconomic, and cultural backgrounds (especially first-generation college studen",
+      "alternateUrls": [
+        "https://northampton.wd5.myworkdayjobs.com/en-US/NCC/job/Adjunct--Mathematics_JR3701"
+      ],
+      "enrichmentSource": "https://northampton.wd5.myworkdayjobs.com/en-US/NCC/job/Bethlehem/Adjunct--Mathematics_JR3701",
+      "enrichedAt": "2026-11-29"
     },
     {
       "id": "northampton-cc-mathematics-adjunct-pool-2026",
@@ -1789,8 +1798,8 @@
       "priority": "medium",
       "postingUrl": "https://simplify.jobs/p/d826644f-27c9-4718-a933-947531f1bf4a/Mathematics-Adjunct",
       "officialUrl": "https://www.northampton.edu/about/working-at-ncc/employment-opportunities.html",
-      "deadline": null,
-      "deadlineVerified": false,
+      "deadline": "2026-10-03",
+      "deadlineVerified": true,
       "targetApplyBy": null,
       "documents": [
         "WR_NCC_CV.pdf (3 pages)",
@@ -1803,7 +1812,14 @@
       "submittedAt": null,
       "lastReviewed": "2026-11-29",
       "nextAction": "Review exact employer Workday pool opening, verify professional referee contact details and permission, submit CV/cover letter/references in one sitting, confirm submission.",
-      "notes": "Five-document upload limit; 4 PDFs for CV, letter, references and optional teaching statement are within limit. A private combined single PDF is also supplied; do not commit private contact details to public repo. No teaching of mathematics as instructor-of-record claimed. PDFs/TeX built in chat; binary files not yet on GitHub. No submission confirmed."
+      "notes": "Five-document upload limit; 4 PDFs for CV, letter, references and optional teaching statement are within limit. A private combined single PDF is also supplied; do not commit private contact details to public repo. No teaching of mathematics as instructor-of-record claimed. PDFs/TeX built in chat; binary files not yet on GitHub. No submission confirmed.",
+      "enrichmentStatus": "complete",
+      "enrichmentMessage": "Structured JobPosting data extracted from the public posting page. Review the details and verify required documents before applying.",
+      "deadlineSource": "Schema.org JobPosting.validThrough",
+      "datePosted": "2026-09-03",
+      "postingDescription": "The staff and faculty of Northampton Community College share a single goal: to help students transform their lives through education. It's a goal that reaps rewards thousands of times over the course of a career. Employees at Northampton receive competitive compensation and an array of benefits while working on campuses located in a region with a very high quality of life. We invite you to consider to applying for one of our currently available positions. For more information on the College, please visit www.northampton.edu . For more information on life in the Lehigh Valley, please visit https://www.northampton.edu/human-resources/life-in-the-area.htm . NCC is strongly committed to increasing the diversity of the college community and the curriculum. Candidates who can contribute to that goal are encouraged to identify their strengths or experiences in this area. *** Adjuncts - Mathematics ~~~~~~~~~~~~~~~~~~~~~ Please apply here for possible future openings. As specific needs for these types of positions are not always known, applicants who meet the initial review for qualifications will be placed into a pool for future consideration as positions become available. When an opening occurs, the hiring manager(s) will review this pool of applicants. Should review of your qualifications result in a decision to pursue your candidacy, you will be contacted. ~~~~~~~~~~~~~~~~~~~~~ Summary: Credit part-time, adjunct faculty teaching positions in Mathematics. Opportunities may be available at the Bethlehem, PA campus, Monroe campus located in Tannersville, PA and/or online. Qualifications: Master’s degree in discipline or related field from a regionally accredited Institution required. College teaching experience preferred. Special Instructions: The number of adjunct instructors ",
+      "enrichmentSource": "https://simplify.jobs/p/d826644f-27c9-4718-a933-947531f1bf4a/Mathematics-Adjunct",
+      "enrichedAt": "2026-11-29"
     }
   ]
 }
