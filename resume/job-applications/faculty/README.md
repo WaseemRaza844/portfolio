@@ -26,3 +26,7 @@ For new faculty applications, prefer a `variant.json` overlay based on `faculty`
 - [Sussex County Community College — Adjunct Instructor of Math](sussex-county-community-college-math-adjunct-2026/README.md): tailored mathematics CV, cover letter and teaching philosophy prepared; degree-eligibility and daytime schedule unresolved; not submitted.
 
 - [Sussex County Community College — Computer Concepts & Applications (Delaware Valley satellite)](sussex-county-community-college-comsci-adjunct-2026/README.md): CV, cover letter and teaching philosophy prepared; Fall 2026 vacancy needs confirmation; not submitted.
+
+- [Adjunct, Mathematics — Developmental Mathematics (JR3701)](northampton-cc-developmental-math-adjunct-jr3701/README.md): shared math CV, dedicated letter and optional teaching statement; not yet submitted.
+
+- [Adjuncts — Mathematics (Future Pool)](northampton-cc-mathematics-adjunct-pool-2026/README.md): shared math CV, dedicated letter and optional teaching statement; not yet submitted.

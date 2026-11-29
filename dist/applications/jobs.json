@@ -1751,6 +1751,59 @@
       "postingDescription": "Adjunct Of Computer ScienceSussex County Community College is currently seeking qualified and dedicated individuals to teach as an Adjunct of Computer Science for Computer Concepts and Applications at our satellite campus located at Delaware Valley High School in Milford, PA for the Fall 2026 semester. Computer Concepts and Applications consists of basic technology concepts with an introduction to Microsoft Office. All instructors are responsible for teaching their assigned courses using a departmentally established course outline based on the master syllabus and assessing the course learning outcomes on the syllabus. Qualified candidates must have a master's degree from a regionally accredited institution. A Bachelor of Science degree is required. Prior teaching experience at the community college level is strongly preferred. The Learning Management System (LMS) that we use is Canvas. Prior knowledge of Canvas or a similar learning platform is preferred. Adjunct pay is based on $910 per credit hour. This class is scheduled for Wednesday evenings 6:00pm - 7:40pm beginning September 8th and concluding on December 23rd.Sussex County Community College is an Equal Opportunity Employer.",
       "enrichmentSource": "https://talents.vaia.com/companies/sussex-county-community-college/milford/adjunct-instructor-of-comsci-105744274/",
       "enrichedAt": "2026-11-29"
+    },
+    {
+      "id": "northampton-cc-developmental-math-adjunct-jr3701",
+      "institution": "Northampton Community College",
+      "title": "Adjunct, Mathematics — Developmental Mathematics (JR3701)",
+      "location": "Bethlehem, PA",
+      "type": "Part-time; developmental mathematics; on-campus daytime/afternoon",
+      "area": "Pre-Algebra, Elementary Algebra, Intermediate Algebra",
+      "status": "ready",
+      "priority": "medium",
+      "postingUrl": "https://northampton.wd5.myworkdayjobs.com/en-US/NCC/job/Bethlehem/Adjunct--Mathematics_JR3701",
+      "officialUrl": "https://northampton.wd5.myworkdayjobs.com/en-US/NCC/job/Bethlehem/Adjunct--Mathematics_JR3701",
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "WR_NCC_CV.pdf (3 pages)",
+        "WR_NCC_Dev_CL.pdf (1 page)",
+        "WR_NCC_TS.pdf (optional 2-page teaching statement)"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/northampton-cc-developmental-math-adjunct-jr3701/",
+      "submittedAt": null,
+      "lastReviewed": "2026-11-29",
+      "nextAction": "Confirm daytime/afternoon availability at Bethlehem campus, ensure ECE graduate degree accepted as related mathematics discipline, then submit through official Workday posting and confirm submission.",
+      "notes": "User-confirmed mathematics tutoring distinct from lecturer-of-record courses. PDFs/TeX generated, checked, and in downloadable ZIP; binaries not yet committed to GitHub. No ALEKS teaching claimed. No submission confirmed."
+    },
+    {
+      "id": "northampton-cc-mathematics-adjunct-pool-2026",
+      "institution": "Northampton Community College",
+      "title": "Adjuncts — Mathematics (Future Pool)",
+      "location": "Bethlehem / Tannersville, PA or online",
+      "type": "Part-time; adjunct mathematics future pool",
+      "area": "Developmental Algebra; Statistics; Pre-Calculus; Calculus; quantitative literacy",
+      "status": "ready",
+      "priority": "medium",
+      "postingUrl": "https://simplify.jobs/p/d826644f-27c9-4718-a933-947531f1bf4a/Mathematics-Adjunct",
+      "officialUrl": "https://www.northampton.edu/about/working-at-ncc/employment-opportunities.html",
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "WR_NCC_CV.pdf (3 pages)",
+        "WR_NCC_Pool_CL.pdf (1 page)",
+        "Three professional references, private application upload (verification pending)",
+        "WR_NCC_TS.pdf (optional 2-page teaching statement)"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/northampton-cc-mathematics-adjunct-pool-2026/",
+      "submittedAt": null,
+      "lastReviewed": "2026-11-29",
+      "nextAction": "Review exact employer Workday pool opening, verify professional referee contact details and permission, submit CV/cover letter/references in one sitting, confirm submission.",
+      "notes": "Five-document upload limit; 4 PDFs for CV, letter, references and optional teaching statement are within limit. A private combined single PDF is also supplied; do not commit private contact details to public repo. No teaching of mathematics as instructor-of-record claimed. PDFs/TeX built in chat; binary files not yet on GitHub. No submission confirmed."
     }
   ]
 }
