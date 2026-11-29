@@ -1646,7 +1646,14 @@
       "submittedAt": null,
       "lastReviewed": "2026-11-29",
       "nextAction": "Check with MSC whether ECE/Telecommunications graduate transcripts satisfy the 18 graduate science hours/physics-subfield requirement; confirm remote/distance-site expectations and submit through MSC careers if eligible; report submission.",
-      "notes": "Three PDF documents and editable LaTeX compiled and visually verified locally; downloadable sync ZIP provided. GitHub folder initially contains only README, not PDF binaries, until applicant runs local sync script. No prior instructor-of-record physics or online science experience claimed. No submission confirmed. Salary $600 per credit."
+      "notes": "Three PDF documents and editable LaTeX compiled and visually verified locally; downloadable sync ZIP provided. GitHub folder initially contains only README, not PDF binaries, until applicant runs local sync script. No prior instructor-of-record physics or online science experience claimed. No submission confirmed. Salary $600 per credit.",
+      "enrichmentStatus": "partial",
+      "enrichmentMessage": "Basic page metadata extracted. Institution, deadline, eligibility, and required documents may still need manual verification.",
+      "alternateUrls": [
+        "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179588049"
+      ],
+      "enrichmentSource": "https://www.higheredjobs.com/adjunct/details.cfm?JobCode=179588049",
+      "enrichedAt": "2026-11-29"
     }
   ]
 }
