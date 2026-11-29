@@ -1718,6 +1718,32 @@
       "enrichmentStatus": "failed",
       "enrichmentMessage": "Automatic page extraction could not access this posting (HTTP Error 401: Unauthorized). Research the link manually.",
       "enrichedAt": "2026-11-29"
+    },
+    {
+      "id": "sussex-county-community-college-comsci-adjunct-2026",
+      "institution": "Sussex County Community College",
+      "title": "Adjunct Instructor of ComSci — Computer Concepts and Applications",
+      "location": "Milford, PA (Delaware Valley High School)",
+      "type": "Part-time; hybrid adjunct; Fall 2026 class in progress",
+      "area": "Computer literacy, Microsoft Office, introductory IT and computing",
+      "status": "preparing",
+      "priority": "medium",
+      "postingUrl": "https://talents.vaia.com/companies/sussex-county-community-college/milford/adjunct-instructor-of-comsci-105744274/",
+      "officialUrl": "https://sussex.edu/about-sussex/jobs/",
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "WR_SussexCS_CV.pdf — 3-page tailored CV",
+        "WR_SussexCS_CL.pdf — 1-page letter of interest",
+        "WR_SussexCS_TS.pdf — optional teaching philosophy"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/sussex-county-community-college-comsci-adjunct-2026/",
+      "submittedAt": null,
+      "lastReviewed": "2026-11-29",
+      "nextAction": "Verify whether the Fall 2026 COMS110 adjunct opening is still recruitable or can be considered for a future section; confirm hybrid workload and evening commuting, then submit if still accepting applicants.",
+      "notes": "The Fall 2026 Wednesday 6:00-7:40 p.m. hybrid class at Delaware Valley HS was already underway on 2026-11-29; employer course page corroborates timing. Listing says $910/credit; actual current compensation should be confirmed. Bachelor of Science and master's degree obtained; Computer Programming previously taught at University of Lahore. Microsoft Office teaching and Canvas are proposed skills, not claimed prior assignments. Three PDFs and TeX sources compiled and QA checked locally; download ZIP includes optional Windows GitHub binary sync; PDFs not yet in public repo. Submission not confirmed."
     }
   ]
 }
