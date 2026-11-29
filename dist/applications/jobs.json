@@ -1689,6 +1689,32 @@
       ],
       "enrichmentSource": "https://bucks.wd1.myworkdayjobs.com/BCCC/job/Newtown-PA-18940-USA/Full-Time-Special-Term-Contract-Instructor---Computer-Science_R0001453",
       "enrichedAt": "2026-11-29"
+    },
+    {
+      "id": "sussex-county-community-college-math-adjunct-2026",
+      "institution": "Sussex County Community College",
+      "title": "Adjunct Instructor of Math — Statistics and Related Courses",
+      "location": "Newton, NJ",
+      "type": "Part-time, daytime, on-campus adjunct",
+      "area": "Statistics, Algebra, Pre-Calculus, Calculus, Quantitative Literacy",
+      "status": "preparing",
+      "priority": "medium",
+      "postingUrl": "https://www.indeed.com/viewjob?jk=dee49b20f30fe845",
+      "officialUrl": null,
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "WR_Sussex_CV.pdf — 3-page mathematics CV",
+        "WR_Sussex_CL.pdf — 1-page cover letter",
+        "WR_Sussex_TS.pdf — 2-page optional teaching philosophy"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/sussex-county-community-college-math-adjunct-2026/",
+      "submittedAt": null,
+      "lastReviewed": "2026-11-29",
+      "nextAction": "Ask SCCC whether the mandatory BSc Mathematics/Statistics requirement can be waived for ECE PhD and Telecom Engineering degrees; verify 18 graduate Math credit equivalency and daytime availability, then submit if eligible.",
+      "notes": "Posted Bachelor's in Mathematics or Statistics explicitly required, candidate's degrees are in Engineering, so eligibility is not established. Tutoring Algebra I/II, Calculus I/II, Linear Algebra and Statistics is distinct from formally taught Computer Programming/Communication Systems/Wireless Communication. Canvas experience unverified. $910 per credit. CV/CL/teaching PDF and LaTeX compiled and available in chat ZIP; binary documents not uploaded to public GitHub. No submission confirmed."
     }
   ]
 }

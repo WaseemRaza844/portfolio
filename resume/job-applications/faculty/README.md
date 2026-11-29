@@ -22,3 +22,5 @@ For new faculty applications, prefer a `variant.json` overlay based on `faculty`
 - [Murray State College (Oklahoma) — Online Science Adjunct](murray-state-college-science-adjunct-online-2026/README.md): documents verified; transcript/graduate-credit eligibility check pending; status ready, not submitted.
 
 - [Bucks County Community College — Special Term Computer Science Instructor (R0001453)](bucks-county-cs-instructor-r0001453/README.md): CV, cover letter, and teaching statement prepared; eligibility check pending; not submitted.
+
+- [Sussex County Community College — Adjunct Instructor of Math](sussex-county-community-college-math-adjunct-2026/README.md): tailored mathematics CV, cover letter and teaching philosophy prepared; degree-eligibility and daytime schedule unresolved; not submitted.
