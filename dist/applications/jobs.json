@@ -1730,8 +1730,8 @@
       "priority": "medium",
       "postingUrl": "https://talents.vaia.com/companies/sussex-county-community-college/milford/adjunct-instructor-of-comsci-105744274/",
       "officialUrl": "https://sussex.edu/about-sussex/jobs/",
-      "deadline": null,
-      "deadlineVerified": false,
+      "deadline": "2027-02-05",
+      "deadlineVerified": true,
       "targetApplyBy": null,
       "documents": [
         "WR_SussexCS_CV.pdf — 3-page tailored CV",
@@ -1743,7 +1743,14 @@
       "submittedAt": null,
       "lastReviewed": "2026-11-29",
       "nextAction": "Verify whether the Fall 2026 COMS110 adjunct opening is still recruitable or can be considered for a future section; confirm hybrid workload and evening commuting, then submit if still accepting applicants.",
-      "notes": "The Fall 2026 Wednesday 6:00-7:40 p.m. hybrid class at Delaware Valley HS was already underway on 2026-11-29; employer course page corroborates timing. Listing says $910/credit; actual current compensation should be confirmed. Bachelor of Science and master's degree obtained; Computer Programming previously taught at University of Lahore. Microsoft Office teaching and Canvas are proposed skills, not claimed prior assignments. Three PDFs and TeX sources compiled and QA checked locally; download ZIP includes optional Windows GitHub binary sync; PDFs not yet in public repo. Submission not confirmed."
+      "notes": "The Fall 2026 Wednesday 6:00-7:40 p.m. hybrid class at Delaware Valley HS was already underway on 2026-11-29; employer course page corroborates timing. Listing says $910/credit; actual current compensation should be confirmed. Bachelor of Science and master's degree obtained; Computer Programming previously taught at University of Lahore. Microsoft Office teaching and Canvas are proposed skills, not claimed prior assignments. Three PDFs and TeX sources compiled and QA checked locally; download ZIP includes optional Windows GitHub binary sync; PDFs not yet in public repo. Submission not confirmed.",
+      "enrichmentStatus": "complete",
+      "enrichmentMessage": "Structured JobPosting data extracted from the public posting page. Review the details and verify required documents before applying.",
+      "deadlineSource": "Schema.org JobPosting.validThrough",
+      "datePosted": "2026-05-11",
+      "postingDescription": "Adjunct Of Computer ScienceSussex County Community College is currently seeking qualified and dedicated individuals to teach as an Adjunct of Computer Science for Computer Concepts and Applications at our satellite campus located at Delaware Valley High School in Milford, PA for the Fall 2026 semester. Computer Concepts and Applications consists of basic technology concepts with an introduction to Microsoft Office. All instructors are responsible for teaching their assigned courses using a departmentally established course outline based on the master syllabus and assessing the course learning outcomes on the syllabus. Qualified candidates must have a master's degree from a regionally accredited institution. A Bachelor of Science degree is required. Prior teaching experience at the community college level is strongly preferred. The Learning Management System (LMS) that we use is Canvas. Prior knowledge of Canvas or a similar learning platform is preferred. Adjunct pay is based on $910 per credit hour. This class is scheduled for Wednesday evenings 6:00pm - 7:40pm beginning September 8th and concluding on December 23rd.Sussex County Community College is an Equal Opportunity Employer.",
+      "enrichmentSource": "https://talents.vaia.com/companies/sussex-county-community-college/milford/adjunct-instructor-of-comsci-105744274/",
+      "enrichedAt": "2026-11-29"
     }
   ]
 }
