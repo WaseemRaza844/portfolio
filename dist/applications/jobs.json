@@ -1654,6 +1654,32 @@
       ],
       "enrichmentSource": "https://www.higheredjobs.com/adjunct/details.cfm?JobCode=179588049",
       "enrichedAt": "2026-11-29"
+    },
+    {
+      "id": "bucks-county-cs-instructor-r0001453",
+      "institution": "Bucks County Community College",
+      "title": "Full-Time Special Term Contract Instructor — Computer Science",
+      "location": "Newtown, PA",
+      "type": "Full-time special-term faculty, 2027–2028 academic year",
+      "area": "Computer Science, Programming, AI/ML, Data Science, Networking",
+      "status": "ready",
+      "priority": "high",
+      "postingUrl": "https://bucks.wd1.myworkdayjobs.com/BCCC/job/Newtown-PA-18940-USA/Full-Time-Special-Term-Contract-Instructor---Computer-Science_R0001453",
+      "officialUrl": "https://bucks.wd1.myworkdayjobs.com/BCCC/job/Newtown-PA-18940-USA/Full-Time-Special-Term-Contract-Instructor---Computer-Science_R0001453",
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "WR_Bucks_CV.pdf (3-page CV)",
+        "WR_Bucks_CL.pdf (one-page cover letter)",
+        "WR_Bucks_TS.pdf (optional teaching statement)"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/bucks-county-cs-instructor-r0001453/",
+      "submittedAt": null,
+      "lastReviewed": "2026-11-29",
+      "nextAction": "Verify at least 18 graduate credit hours in CS or directly related discipline using transcripts, check Workday application requirements, and submit; confirm submission afterward.",
+      "notes": "R0001453; full-time special-term 2027–2028, August 15, 2027 anticipated start; not tenure track. PhD ECE, AI/ML experience and prior programming teaching relevant, but formal 18-graduate-credit determination needed. No visa sponsorship; E-Verify; authorization must be confirmed for start date. Short-named PDFs and TeX generated/visually verified in chat and ZIP supplied; PDFs have not been committed to public GitHub. No submission confirmed."
     }
   ]
 }

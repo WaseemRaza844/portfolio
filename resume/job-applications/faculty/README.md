@@ -20,3 +20,5 @@ For new faculty applications, prefer a `variant.json` overlay based on `faculty`
 - [Excelsior University — Part-Time Online Faculty, Computer Science](excelsior-university-online-computer-science-adjunct-2026/README.md): CV and one-page letter verified; three private references pending; status preparing.
 
 - [Murray State College (Oklahoma) — Online Science Adjunct](murray-state-college-science-adjunct-online-2026/README.md): documents verified; transcript/graduate-credit eligibility check pending; status ready, not submitted.
+
+- [Bucks County Community College — Special Term Computer Science Instructor (R0001453)](bucks-county-cs-instructor-r0001453/README.md): CV, cover letter, and teaching statement prepared; eligibility check pending; not submitted.
