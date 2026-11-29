@@ -1714,7 +1714,10 @@
       "submittedAt": null,
       "lastReviewed": "2026-11-29",
       "nextAction": "Ask SCCC whether the mandatory BSc Mathematics/Statistics requirement can be waived for ECE PhD and Telecom Engineering degrees; verify 18 graduate Math credit equivalency and daytime availability, then submit if eligible.",
-      "notes": "Posted Bachelor's in Mathematics or Statistics explicitly required, candidate's degrees are in Engineering, so eligibility is not established. Tutoring Algebra I/II, Calculus I/II, Linear Algebra and Statistics is distinct from formally taught Computer Programming/Communication Systems/Wireless Communication. Canvas experience unverified. $910 per credit. CV/CL/teaching PDF and LaTeX compiled and available in chat ZIP; binary documents not uploaded to public GitHub. No submission confirmed."
+      "notes": "Posted Bachelor's in Mathematics or Statistics explicitly required, candidate's degrees are in Engineering, so eligibility is not established. Tutoring Algebra I/II, Calculus I/II, Linear Algebra and Statistics is distinct from formally taught Computer Programming/Communication Systems/Wireless Communication. Canvas experience unverified. $910 per credit. CV/CL/teaching PDF and LaTeX compiled and available in chat ZIP; binary documents not uploaded to public GitHub. No submission confirmed.",
+      "enrichmentStatus": "failed",
+      "enrichmentMessage": "Automatic page extraction could not access this posting (HTTP Error 401: Unauthorized). Research the link manually.",
+      "enrichedAt": "2026-11-29"
     }
   ]
 }
