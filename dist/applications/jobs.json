@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "description": "Public, non-sensitive faculty job application tracker; submission statuses only when user-confirmed.",
   "statuses": [
     "saved",
@@ -1853,6 +1853,32 @@
       "postingDescription": "Fostering diversity and an intellectual environment, Rice University is a comprehensive research university located on a 300-acre tree-lined campus in Houston, Texas. Rice produces the next generation of leaders and advances tomorrow’s thinking.",
       "enrichmentSource": "https://eceweb.rice.edu/about/open-positions",
       "enrichedAt": "2026-12-08"
+    },
+    {
+      "id": "chicago-school-math-instructor-sme-online-2026",
+      "institution": "The Chicago School",
+      "title": "Adjunct Faculty — Math Instructor / Subject Matter Expert, General Education Online Campus",
+      "location": "Remote — Online Campus",
+      "type": "Part-time online adjunct faculty and course development",
+      "area": "Basic Algebra; College Algebra; Statistics; Contemporary Mathematics; Quantitative Literacy",
+      "status": "ready",
+      "priority": "medium",
+      "postingUrl": "https://www.thechicagoschool.edu/career-opportunities/",
+      "officialUrl": null,
+      "deadline": null,
+      "deadlineVerified": false,
+      "targetApplyBy": null,
+      "documents": [
+        "WR_TCS_CV.pdf — 3-page Mathematics faculty CV",
+        "WR_TCS_CL.pdf — 1-page required cover letter",
+        "WR_TCS_TS.pdf — 2-page optional teaching and course-development statement"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/chicago-school-math-instructor-sme-online-2026/",
+      "submittedAt": null,
+      "lastReviewed": "2026-12-08",
+      "nextAction": "Find exact Workday vacancy and confirm it is active; check whether ECE/Telecommunications master's/PhD are accepted as closely related mathematics degrees and whether mathematics tutoring plus undergraduate ECE instruction satisfies mathematics teaching requirement. If eligible, submit CV and cover letter and upload optional teaching statement only when requested. Applicant must confirm before status becomes submitted.",
+      "notes": "Posting supplied directly by applicant on Dec 8, 2026; exact employer Workday requisition could not independently be verified online. University has similar online General Education adjunct roles and Canvas/TOPS process. Applicant's formal university teaching is in Computer Programming, Communication Systems, and Wireless Communication; mathematics work is tutoring and quantitative coursework/research, not mathematics instructor-of-record. Degrees are engineering, not Mathematics. Documents compiled and visually verified; actual PDFs and TeX sources in downloadable WR_TCS_Math_2026.zip, not yet committed to public GitHub. No submission confirmation."
     }
   ]
 }
