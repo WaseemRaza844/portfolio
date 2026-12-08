@@ -1878,7 +1878,15 @@
       "submittedAt": null,
       "lastReviewed": "2026-12-08",
       "nextAction": "Find exact Workday vacancy and confirm it is active; check whether ECE/Telecommunications master's/PhD are accepted as closely related mathematics degrees and whether mathematics tutoring plus undergraduate ECE instruction satisfies mathematics teaching requirement. If eligible, submit CV and cover letter and upload optional teaching statement only when requested. Applicant must confirm before status becomes submitted.",
-      "notes": "Posting supplied directly by applicant on Dec 8, 2026; exact employer Workday requisition could not independently be verified online. University has similar online General Education adjunct roles and Canvas/TOPS process. Applicant's formal university teaching is in Computer Programming, Communication Systems, and Wireless Communication; mathematics work is tutoring and quantitative coursework/research, not mathematics instructor-of-record. Degrees are engineering, not Mathematics. Documents compiled and visually verified; actual PDFs and TeX sources in downloadable WR_TCS_Math_2026.zip, not yet committed to public GitHub. No submission confirmation."
+      "notes": "Posting supplied directly by applicant on Dec 8, 2026; exact employer Workday requisition could not independently be verified online. University has similar online General Education adjunct roles and Canvas/TOPS process. Applicant's formal university teaching is in Computer Programming, Communication Systems, and Wireless Communication; mathematics work is tutoring and quantitative coursework/research, not mathematics instructor-of-record. Degrees are engineering, not Mathematics. Documents compiled and visually verified; actual PDFs and TeX sources in downloadable WR_TCS_Math_2026.zip, not yet committed to public GitHub. No submission confirmation.",
+      "enrichmentStatus": "partial",
+      "enrichmentMessage": "Basic page metadata extracted. Institution, deadline, eligibility, and required documents may still need manual verification.",
+      "postingDescription": "The Chicago School strives to maintain its reputation as an employer of choice in higher education. Check out our available career opportunities.",
+      "alternateUrls": [
+        "https://www.thechicagoschool.edu/in-the-community/careers/"
+      ],
+      "enrichmentSource": "https://www.thechicagoschool.edu/in-the-community/careers/",
+      "enrichedAt": "2026-12-08"
     }
   ]
 }
