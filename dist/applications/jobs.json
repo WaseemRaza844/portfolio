@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "description": "Public, non-sensitive faculty job application tracker; submission statuses only when user-confirmed.",
   "statuses": [
     "saved",
@@ -1847,7 +1847,12 @@
       "submittedAt": null,
       "lastReviewed": "2026-12-07",
       "nextAction": "Review 4 PDFs, confirm 3–5 current referees and request recommendation letters, then submit via Rice Interfolio 197274 before December 21, 2026; confirm submission.",
-      "notes": "Rice ECE AI and Computing Systems posting explicitly lists December 21, 2026 for full consideration. A user-supplied HigherEdJobs excerpt listed January 4, which belongs to a distinct Rice AI for Sustainability and Resilience search; prioritize the current official ECE date. Research CV and three statements compiled in ChatGPT, all PDFs quality checked; downloadable WR_Rice_2027.zip, editable TeX and optional Git sync. GitHub initially holds only README and tracker entry, not PDFs or TeX. Existing academic/research experience preserved, GRA ended Sep 20 2024 while PhD July 2025. References and immigration data remain private. No submission confirmed."
+      "notes": "Rice ECE AI and Computing Systems posting explicitly lists December 21, 2026 for full consideration. A user-supplied HigherEdJobs excerpt listed January 4, which belongs to a distinct Rice AI for Sustainability and Resilience search; prioritize the current official ECE date. Research CV and three statements compiled in ChatGPT, all PDFs quality checked; downloadable WR_Rice_2027.zip, editable TeX and optional Git sync. GitHub initially holds only README and tracker entry, not PDFs or TeX. Existing academic/research experience preserved, GRA ended Sep 20 2024 while PhD July 2025. References and immigration data remain private. No submission confirmed.",
+      "enrichmentStatus": "partial",
+      "enrichmentMessage": "Basic page metadata extracted. Institution, deadline, eligibility, and required documents may still need manual verification.",
+      "postingDescription": "Fostering diversity and an intellectual environment, Rice University is a comprehensive research university located on a 300-acre tree-lined campus in Houston, Texas. Rice produces the next generation of leaders and advances tomorrow’s thinking.",
+      "enrichmentSource": "https://eceweb.rice.edu/about/open-positions",
+      "enrichedAt": "2026-12-08"
     }
   ]
 }
