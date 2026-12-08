@@ -30,3 +30,5 @@ For new faculty applications, prefer a `variant.json` overlay based on `faculty`
 - [Adjunct, Mathematics — Developmental Mathematics (JR3701)](northampton-cc-developmental-math-adjunct-jr3701/README.md): shared math CV, dedicated letter and optional teaching statement; not yet submitted.
 
 - [Adjuncts — Mathematics (Future Pool)](northampton-cc-mathematics-adjunct-pool-2026/README.md): shared math CV, dedicated letter and optional teaching statement; not yet submitted.
+
+- [Rice University ECE — Assistant Professor, AI and Computing Systems (2027)](rice-university-ece-ai-computing-systems-2027/README.md): CV/cover/research/teaching PDFs compiled; references and Interfolio submission pending; current full-consideration date December 21, 2026.

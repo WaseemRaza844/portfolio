@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-07",
   "description": "Public, non-sensitive faculty job application tracker; submission statuses only when user-confirmed.",
   "statuses": [
     "saved",
@@ -1820,6 +1820,34 @@
       "postingDescription": "The staff and faculty of Northampton Community College share a single goal: to help students transform their lives through education. It's a goal that reaps rewards thousands of times over the course of a career. Employees at Northampton receive competitive compensation and an array of benefits while working on campuses located in a region with a very high quality of life. We invite you to consider to applying for one of our currently available positions. For more information on the College, please visit www.northampton.edu . For more information on life in the Lehigh Valley, please visit https://www.northampton.edu/human-resources/life-in-the-area.htm . NCC is strongly committed to increasing the diversity of the college community and the curriculum. Candidates who can contribute to that goal are encouraged to identify their strengths or experiences in this area. *** Adjuncts - Mathematics ~~~~~~~~~~~~~~~~~~~~~ Please apply here for possible future openings. As specific needs for these types of positions are not always known, applicants who meet the initial review for qualifications will be placed into a pool for future consideration as positions become available. When an opening occurs, the hiring manager(s) will review this pool of applicants. Should review of your qualifications result in a decision to pursue your candidacy, you will be contacted. ~~~~~~~~~~~~~~~~~~~~~ Summary: Credit part-time, adjunct faculty teaching positions in Mathematics. Opportunities may be available at the Bethlehem, PA campus, Monroe campus located in Tannersville, PA and/or online. Qualifications: Master’s degree in discipline or related field from a regionally accredited Institution required. College teaching experience preferred. Special Instructions: The number of adjunct instructors ",
       "enrichmentSource": "https://simplify.jobs/p/d826644f-27c9-4718-a933-947531f1bf4a/Mathematics-Adjunct",
       "enrichedAt": "2026-11-29"
+    },
+    {
+      "id": "rice-university-ece-ai-computing-systems-2027",
+      "institution": "Rice University",
+      "title": "Tenure-Track Assistant Professor — AI and Computing Systems (ECE)",
+      "location": "Houston, TX",
+      "type": "Tenure-track Assistant Professor; full time; July 2027 anticipated start",
+      "area": "AI-native wireless; robust ML; networked intelligent systems; generative propagation models",
+      "status": "ready",
+      "priority": "high",
+      "postingUrl": "https://eceweb.rice.edu/about/open-positions",
+      "officialUrl": "https://apply.interfolio.com/197274",
+      "deadline": "2026-12-21",
+      "deadlineVerified": true,
+      "targetApplyBy": "2026-12-21",
+      "documents": [
+        "WR_Rice_CL.pdf — 1-page cover letter",
+        "WR_Rice_CV.pdf — 3-page academic CV",
+        "WR_Rice_RS.pdf — 4-page research statement",
+        "WR_Rice_TS.pdf — 2-page teaching philosophy",
+        "Three to five private referee contacts; Interfolio sends letters at application"
+      ],
+      "documentsReady": true,
+      "applicationFolder": "resume/job-applications/faculty/rice-university-ece-ai-computing-systems-2027/",
+      "submittedAt": null,
+      "lastReviewed": "2026-12-07",
+      "nextAction": "Review 4 PDFs, confirm 3–5 current referees and request recommendation letters, then submit via Rice Interfolio 197274 before December 21, 2026; confirm submission.",
+      "notes": "Rice ECE AI and Computing Systems posting explicitly lists December 21, 2026 for full consideration. A user-supplied HigherEdJobs excerpt listed January 4, which belongs to a distinct Rice AI for Sustainability and Resilience search; prioritize the current official ECE date. Research CV and three statements compiled in ChatGPT, all PDFs quality checked; downloadable WR_Rice_2027.zip, editable TeX and optional Git sync. GitHub initially holds only README and tracker entry, not PDFs or TeX. Existing academic/research experience preserved, GRA ended Sep 20 2024 while PhD July 2025. References and immigration data remain private. No submission confirmed."
     }
   ]
 }
